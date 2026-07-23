@@ -10,6 +10,9 @@ app.get("/", (req, res) => {
 app.get("/get-students",(req, res)=>{
     res.json("add new students")
 })
+app.post("/create-student",(req, res) => {
+  res.json({message: "data fetched"})  
+})
 
 
 
