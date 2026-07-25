@@ -13,6 +13,9 @@ app.get("/get-students",(req, res)=>{
 app.post("/create-student",(req, res) => {
   res.json({message: "data fetched"})  
 })
+app.post("/create-one-students", (req, res) => {
+    res.json("put one student)
+}
 
 
 
